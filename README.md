@@ -1,5 +1,7 @@
 # Multilayer OLED transfer-matrix and Green-function explorations
 
+**[Mongelli Labs problem guide](https://github.com/gmongell/mongelli-labs-wolfram)** · [Thin films and optical interfaces](https://github.com/gmongell/mongelli-labs-wolfram/blob/main/guides/layers.md)
+
 Python scripts and Mathematica notebook revisions exploring multilayer optics, polarization, wavelength dependence, and OLED outcoupling concepts.
 
 ## Functions and engineering applications
