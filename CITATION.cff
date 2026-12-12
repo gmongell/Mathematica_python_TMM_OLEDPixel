@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: Cite the repository and the exact revision you used. This citation identifies the archive. Credit original authors, contributors and vendors for the individual files you use.
+title: Multilayer OLED transfer-matrix and Green-function explorations
+type: software
+repository-code: https://github.com/gmongell/Mathematica_python_TMM_OLEDPixel
+authors:
+- family-names: Mongelli
+  given-names: Guy Francis
+  affiliation: Mongelli Labs
