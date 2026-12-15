@@ -1,3 +1,6 @@
+(* Project summary: Initial multilayer OLED TMM model, thickness objective, and outcoupling plots. *)
+(* Method citation: Byrnes, arXiv:1603.02720, https://doi.org/10.48550/arXiv.1603.02720. See MATHEMATICA_NOTEBOOKS.md. *)
+(* Optional CPU parallel sweep: Mathematica/ParallelSweep.wl. Copyright/licensing notices remain unchanged; see README.md. *)
 (* Content-type: application/vnd.wolfram.mathematica *)
 
 (*** Wolfram Notebook File ***)
